@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-maroon: #560000;
+  --color-cream: #fdf9ef;
+  --color-ink: #111111;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-script: "Caveat", cursive;
+  --animate-marquee: marquee 30s linear infinite;
+  @keyframes marquee { to { transform: translateX(-50%); } }
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body { @apply bg-cream font-sans text-ink antialiased; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-marquee { animation: none; }
+}
