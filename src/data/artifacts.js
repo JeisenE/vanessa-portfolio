@@ -59,4 +59,21 @@ export const videoArtifacts = [
     description:
       "A group presentation discussing the impact of social media on our daily lives, including its benefits, challenges, and effects on mental health. We explored topics such as FOMO, social comparison, social media addiction, and how excessive screen time can affect productivity, sleep, and real-life relationships. Through this project, I learned how to work with a team, organize information, and communicate ideas clearly. It also made me more aware of how social media influences our daily habits and the importance of using it responsibly.",
   },
+
+    {
+    id: "strong-presence",
+    title: "Strong Presence Video",
+    label: "Video",
+    videoUrl: "https://drive.google.com/file/d/1khO3sfNRKxOZsVeXKU7IfPxPKqnDdYwI/view?usp=sharing",
+    description:
+      "A self-introduction video where I share my personality, interests, hobbies, and a little about who I am. I talk about being a little shy at first but more talkative once I feel comfortable, as well as my interests in badminton, padel, and perfumes. This experience helped me become more confident in expressing myself and presenting my personality in front of the camera.",
+  },
+  {
+    id: "portfolio-showcase-video",
+    title: "Portfolio Showcase Video",
+    label: "Video",
+    videoUrl: "https://drive.google.com/file/d/1YabKVzrb5nXuYvu5DAqt4PnGJkICw5U2/view?usp=sharing",
+    description:
+      "A video showcasing my portfolio and the progress I have made throughout the semester, particularly in developing my written and spoken communication skills. I walk through several individual and group assignments, sharing what I learned from each experience and highlighting my proudest work. This project helped me reflect on my personal growth, recognize my improvements, and become more confident in expressing my ideas and presenting myself professionally.",
+  },
 ];
