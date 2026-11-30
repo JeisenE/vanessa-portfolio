@@ -9,6 +9,7 @@ import { Growth } from "@/components/sections/Growth";
 import { Achievements } from "@/components/sections/Achievements";
 import { Resume } from "@/components/sections/Resume";
 import { Contact } from "@/components/sections/Contact";
+import { ShowcaseVideo } from "@/components/sections/ShowcaseVideo";
 
 export default function HomePage() {
   return (
@@ -21,6 +22,7 @@ export default function HomePage() {
         <About />
         <Stats />
         <Showcase />
+        <ShowcaseVideo />
         <Growth />
         <Achievements />
         <Resume />
